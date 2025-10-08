@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Ogre Solutions Survey Form</title>
+    </head>
+
+    <body>
+        <h1 id="title">Ogre Solutions Survey Form</h1>
+        <p id="description">Thank you for taking the time to help us improve the platform</p>
+
+        <form id="survey-form">
+
+            <label for="name" id="name-label">Name:</label>
+            <input type="text" id="name" required placeholder = "ex. Juan dela Cruz" />
+
+            <label for="email" id="email-label">Email:</label>
+            <input type="email" id="email" placeholder = "example@email.com" required/>
+
+            <label for="number" id="number-label">Age:</label>
+            <input type= "number" id="number" min="18" max="99" placeholder ="25" />
+
+            <p>What type of warfare are you interested in?</p>
+
+            <select id="dropdown">
+                <option value="option-1">Conventional</input>
+                <option value="option-2">Assymetrical</input>
+            </select>
+
+            <p>What strategy is best when it comes to modern warfare?</p>
+            <input type="radio" id="strategy1" name="war-strategy" value="conventional" checked>
+            <label for="strategy1" >Run and Hide</label>
+            <input type="radio" id="strategy2" name="war-strategy" value="run-and-hide">
+            <label for="strategy2">Fight to the last man</label>
+
+            <p>What industry sector benefits from conflict?</p>
+            <input type="checkbox" id="military" name="industry" value="military" checked />
+            <label for="military">Military Industry</label>
+            <input type="checkbox" id="banking" name="industry" value="banking" checked />
+            <label for="energy">Banking Sector</label>
+            <input type="checkbox" id="energy" name="industry" value="energy" />
+            <label for="energy">Energy Sector</label>
+            <input type="checkbox" id="media" name="industry" value="media" />
+            <label for="media">Media Sector</label>
+
+            <p>What are your thoughts of the conflict happening globally?</p>            
+            <textarea id="message" rows=5 cols=50></textarea>
+            
+            <button type="submit" id="submit">Submit</button>
+
+            
+        </form>
+    </body>
+</html>
